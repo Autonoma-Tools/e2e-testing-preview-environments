@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "slug": "e2e-testing-preview-environments",
+  "step": "created",
+  "completed_specs": [],
+  "pending_specs": [
+    "playwright-github-actions-yaml",
+    "playwright-config-preview",
+    "playwright-bypass-config",
+    "cypress-github-actions-yaml",
+    "autonoma-api-trigger"
+  ],
+  "created_at": "2026-04-16T20:00:00Z",
+  "updated_at": "2026-04-16T20:00:00Z"
+}
