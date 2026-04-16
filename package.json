@@ -1,0 +1,18 @@
+{
+  "name": "e2e-testing-preview-environments",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Companion code for the Autonoma blog post 'E2E Testing on Preview Environments: The 4-Step Loop'.",
+  "scripts": {
+    "test": "playwright test",
+    "test:bypass": "playwright test --config=playwright.config.bypass.ts",
+    "trigger:autonoma": "node scripts/trigger-autonoma.js"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.48.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
